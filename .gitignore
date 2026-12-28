@@ -1,0 +1,5 @@
+.env
+__pycache__/
+.vscode/
+chat_history.json
+pdf_data.json
