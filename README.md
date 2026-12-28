@@ -2,6 +2,8 @@
 
 An AI agent chatbot built with LangChain, FastAPI and Streamlit.
 
+![Agent Desk screenshot](screenshot.png)
+
 ## Features
 - Web search using Tavily
 - Streaming responses
